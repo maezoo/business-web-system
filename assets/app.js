@@ -213,7 +213,8 @@
     'service-cosmetics.html':'화장품·의약외품',
     'service-organization.html':'법인·단체 설립',
     'service-license.html':'민간자격 등록',
-    'service-appeal.html':'행정심판'
+    'service-appeal.html':'행정심판',
+    'service-women-business.html':'여성기업 확인'
   };
   const consultPreset=
     consultPresetByFile[currentFile]||
