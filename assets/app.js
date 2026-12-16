@@ -10,6 +10,7 @@
   if(/service-(cosmetics|pharma)/.test(currentPath)) document.body.classList.add('dg-visual-cosmetics');
   if(/service-organization/.test(currentPath)) document.body.classList.add('dg-visual-organization');
   if(/service-license/.test(currentPath)) document.body.classList.add('dg-visual-license');
+  if(/service-women-business/.test(currentPath)) document.body.classList.add('dg-visual-women');
   if(/service-appeal/.test(currentPath)) document.body.classList.add('dg-visual-appeal');
 
   if(header){
@@ -36,7 +37,8 @@
         ['화장품 · 의약품 · 의약외품','제조업 · 책임판매업 · 제조·수입업',p+'service-cosmetics.html'],
         ['법인 · 단체 설립','사단법인 · 재단법인 · 민간단체 · 사회적기업',p+'service-organization.html'],
         ['민간자격 등록','등록 절차 · 준비사항 · 등록사례',p+'service-license.html'],
-        ['행정심판','음주운전 · 영업정지 · 학교폭력',p+'service-appeal.html']
+        ['행정심판','음주운전 · 영업정지 · 학교폭력',p+'service-appeal.html'],
+        ['여성기업 확인','신청 대상 · 절차 · 준비서류',p+'service-women-business.html']
       ]
     },
     {
@@ -188,6 +190,9 @@
     },
     'service-license.html':{
       group:'서비스',title:'민간자격 등록',parent:'services.html',siblings:[]
+    },
+    'service-women-business.html':{
+      group:'서비스',title:'여성기업 확인',parent:'services.html',siblings:[]
     },
     'service-appeal-dui.html':{
       group:'행정심판',title:'음주운전 면허구제',parent:'service-appeal.html',
