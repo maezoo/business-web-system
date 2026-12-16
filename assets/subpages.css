@@ -432,7 +432,7 @@
 .dg-visual-organization main .subhero{--hero-visual:url("https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=82&w=1800")}
 .dg-visual-license main .subhero{--hero-visual:url("https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=82&w=1800")}
 .dg-visual-women main .subhero{--hero-visual:url("https://images.unsplash.com/photo-1695388474402-ed805a890d8d?auto=format&fit=crop&q=82&w=1800")}
-.dg-visual-appeal main .subhero{--hero-visual:url("https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=78&w=1800")}
+.dg-visual-appeal main .subhero{--hero-visual:url("https://images.unsplash.com/photo-1774898988393-5c752e4d55e9?auto=format&fit=crop&q=82&w=1800")}
 .dg-sub[class*="dg-visual-"] main .subhero::before{
   content:"";position:absolute;z-index:-1;right:0;top:0;width:max(800px,52vw);height:100%;
   background-image:linear-gradient(90deg,rgba(250,248,249,0) 0%,rgba(250,248,249,.08) 28%,rgba(250,248,249,0) 100%),var(--hero-visual);
@@ -452,7 +452,7 @@
 .dg-detail main .subhero,.dg-license main .subhero{padding:64px 0 62px}
 .dg-detail main .subhero h1,.dg-license main .subhero h1{font-size:clamp(38px,4.5vw,60px)}
 .dg-urgent main .subhero{
-  padding:58px 0 60px;
+  padding:64px 0 62px;
   background:linear-gradient(115deg,#faf9f9 0%,#f8f6f7 72%,#f1ecee 100%);
 }
 .dg-urgent main .subhero:after{opacity:.62}
