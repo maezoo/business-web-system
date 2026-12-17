@@ -22,7 +22,7 @@
         </a>
         <button class="menu" type="button" aria-label="메뉴"><span></span><span></span><span></span></button>
         <nav class="nav"></nav>
-        <a class="call-top" href="tel:03180490828">전화 상담</a>
+        <a class="call-top" href="tel:0200000000">전화 상담</a>
       </div>`;
   }
 
@@ -86,17 +86,22 @@
     }).join('');
   }
 
-  const CONTACT = {
-    tel:'03180490828',
-    telText:'031-8049-0828',
-    fax:'070-7500-2992',
-    email:'creafit@naver.com',
-    address:'경기도 김포시 태장로795번길 23, R동 4층 408호 (장기동, 김포마스터비즈파크)'
+  /* 업체 정보는 이 한 곳에서만 관리합니다. 다른 업체용으로 쓸 때 이 값만 바꾸면 됩니다.
+     현재 값은 포트폴리오 공개용 예시입니다. */
+  const CONTACT = window.SITE_CONTACT = {
+    tel:'0200000000',
+    telText:'02-0000-0000',
+    fax:'02-0000-0001',
+    email:'contact@example.com',
+    address:'서울특별시 ○○구 ○○로 00, 0층',
+    demoNotice:'포트폴리오용 리디자인 시안입니다. 실제 동감행정사사무소와 무관하며, 연락처와 주소는 예시입니다.'
   };
 
   document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.setAttribute('href','tel:'+CONTACT.tel));
   document.querySelectorAll('.call-top').forEach(a=>{a.textContent='전화 상담';a.setAttribute('href','tel:'+CONTACT.tel)});
   document.querySelectorAll('.mobile-quick a:first-child').forEach(a=>a.setAttribute('href','tel:'+CONTACT.tel));
+  document.querySelectorAll('[data-contact]').forEach(el=>{const k=el.dataset.contact;if(CONTACT[k]!=null)el.textContent=(el.dataset.prefix||'')+CONTACT[k]});
+  document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.setAttribute('href','mailto:'+CONTACT.email));
 
   const footer=document.querySelector('.site-footer');
   if(footer){
@@ -131,6 +136,7 @@
       <div class="footer-lower">
         <div class="container footer-lower-inner">
           <span class="footer-copy">© DONGGAM ADMINISTRATIVE OFFICE. All rights reserved.</span>
+          <span class="footer-demo">${CONTACT.demoNotice}</span>
         </div>
       </div>`;
   }

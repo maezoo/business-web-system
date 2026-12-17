@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="민간자격 등록, 법인·단체 설립, 화장품·의약품·의약외품 관련 등록·신고, 행정심판 등 주요 행정업무를 안내합니다.">
+  <meta name="description" content="민간자격 등록, 법인·단체 설립, 화장품·의약품·의약외품 관련 등록·신고, 행정심판, 여성기업 확인 등 주요 행정업무를 안내합니다.">
   <title>동감행정사사무소</title>
   <link rel="stylesheet" href="assets/styles.css">
   <style>
@@ -914,7 +914,7 @@
       <div class="hero-copy reveal">
         <span class="home-kicker">DONGGAM ADMINISTRATIVE OFFICE</span>
         <h1>복잡한 행정업무, 정확한 검토에서 시작합니다.</h1>
-        <p class="lead">민간자격 등록, 법인·단체 설립, 화장품·의약품·의약외품 관련 등록·신고와 행정심판 등 주요 행정업무를 분야별로 안내합니다.</p>
+        <p class="lead">민간자격 등록, 법인·단체 설립, 화장품·의약품·의약외품 관련 등록·신고, 행정심판과 여성기업 확인 등 주요 행정업무를 분야별로 안내합니다.</p>
         <div class="hero-actions">
           <a class="btn primary" href="#services">주요 업무 보기</a>
           <a class="btn secondary" href="pages/consult.html">맞춤 상담</a>
@@ -1163,11 +1163,11 @@
         <span class="home-kicker">CONSULTATION</span>
         <h2>필요한 절차와 준비사항, 상담을 통해 확인하세요.</h2>
         <p>현재 상황과 준비 중인 내용을 확인한 뒤<br>필요한 자료와 진행 방향을 안내해드립니다.</p>
-        <a class="consult-phone" href="tel:03180490828">031-8049-0828</a>
+        <a class="consult-phone" href="tel:0200000000" data-contact="telText">02-0000-0000</a>
       </div>
 
       <div class="consult-actions reveal">
-        <a class="consult-call-action" href="tel:03180490828">전화 상담</a>
+        <a class="consult-call-action" href="tel:0200000000">전화 상담</a>
         <a href="pages/consult.html">맞춤 상담</a>
       </div>
     </div>
@@ -1179,7 +1179,7 @@
 <button class="go-top" id="goTop" type="button" aria-label="페이지 맨 위로 이동">↑</button>
 
 <div class="mobile-quick">
-  <a href="tel:03180490828">전화 상담</a>
+  <a href="tel:0200000000">전화 상담</a>
   <a href="pages/consult.html">맞춤 상담</a>
 </div>
 
@@ -1248,8 +1248,8 @@
 
     const consultCallAction = document.querySelector('.consult-call-action');
     if (consultCallAction) {
-      const phoneNumber = '031-8049-0828';
-      const phoneHref = 'tel:03180490828';
+      const phoneNumber = (window.SITE_CONTACT||{}).telText || '02-0000-0000';
+      const phoneHref = 'tel:0200000000';
       let copyResetTimer = null;
 
       const isMobileCall = () => window.matchMedia('(max-width: 760px)').matches;

@@ -279,3 +279,7 @@ textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:13px
 .support-scope b{color:var(--text2);font-size:15px}
 .support-scope p{margin:0;color:var(--sub);font-size:14px}
 @media(max-width:620px){.service-table th,.service-table td{display:block;width:100%}.service-table th{border-bottom:0;padding-bottom:5px}.service-table td{padding-top:5px}.support-scope>div{grid-template-columns:1fr;gap:6px}}
+
+.footer-lower-inner{flex-wrap:wrap;row-gap:4px}
+.footer-demo{flex-basis:100%;display:block;color:rgba(255,255,255,.5);font-size:12px;line-height:1.6;text-align:right}
+@media(max-width:760px){.footer-demo{text-align:left}}
